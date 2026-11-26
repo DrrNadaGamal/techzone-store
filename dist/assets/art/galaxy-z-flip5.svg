@@ -1,0 +1,10 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img"><defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
+ <stop offset="0" stop-color="hsl(300,92%,62%)"/><stop offset="1" stop-color="hsl(345,88%,50%)"/></linearGradient>
+ <linearGradient id="g3s" x1="0" y1="0" x2="1" y2="1">
+ <stop offset="0" stop-color="hsl(300,70%,26%)"/><stop offset="1" stop-color="hsl(345,70%,16%)"/></linearGradient></defs>
+  <rect x="62" y="22" width="76" height="156" rx="18" fill="#0d1117" stroke="url(#g3)" stroke-width="2.5"/>
+  <rect x="68" y="28" width="64" height="144" rx="13" fill="url(#g3s)"/>
+  <rect x="86" y="33" width="28" height="7" rx="3.5" fill="#0d1117"/>
+  <circle cx="100" cy="100" r="26" fill="url(#g3)" opacity=".28"/>
+  <circle cx="100" cy="100" r="13" fill="url(#g3)" opacity=".55"/>
+  <rect x="74" y="40" width="20" height="80" rx="10" fill="rgba(255,255,255,.10)"/></svg>
